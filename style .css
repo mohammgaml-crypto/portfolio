@@ -1,0 +1,183 @@
+body{
+    background-color: rgb(8, 8, 54);
+    background-repeat:no-repeat ;
+    background-position:center ;
+    background-attachment:fixed ;
+    background-size:cover;
+    min-height: 100vh;
+    margin: 0px;
+   
+}
+header{
+    background: rgb(8, 8, 54);
+    text-align: center;
+}
+h1{
+padding: 10px;
+    border-style:solid ;
+    border-color: rgb(19, 19, 111);
+    border-width: 4px;
+    border-radius: 15px;
+    font-family:sans-serif;
+}
+main{
+    margin-left: 10px;
+    margin-right:  10px;
+}
+h1{
+    text-align:center ;
+}
+.navbar ul{
+    list-style-type:none ;
+    background-color:rgb(4, 5, 32) ;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    
+    
+}
+.navbar a{
+    color: white;
+    text-decoration:none ;
+    padding: 15px;
+    display: block;
+    text-align:center ;
+    font-family:sans-serif;
+}
+
+
+.navbar li{
+    float: left;
+}
+
+footer{
+    clear: both;
+    display: block;
+    background-color: rgb(8, 8, 54);
+    backdrop-filter: blur(10px);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    text-align: center;
+    padding: 20px 0;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    z-index: 10000;
+    background: transparent;
+    margin-top: 100;
+}
+button{
+    text-align: center;
+}
+
+.Welcome-card{
+   
+    background-color: rgba(255, 255, 255, 0.1); 
+    
+    
+    border-radius: 20px; 
+    
+    padding: 50px 20px;
+    
+    
+    text-align: center;
+    
+    
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+    
+    backdrop-filter: blur(10px);
+    
+    
+    max-width: 800px;
+    margin: 40px auto;
+    
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+
+.Welcome-card h2 {
+    color: white;
+    font-size: 2.5rem;
+}
+
+
+.Welcome-card h2 span {
+    color: #4dd0e1;
+}
+
+table-container {
+    background: rgba(8, 8, 54, 0.6); 
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    max-width: 95%;
+    margin: 30px auto;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    color: white;
+    font-family: sans-serif;
+}
+
+
+thead tr {
+    background-color: rgba(77, 208, 225, 0.3); 
+}
+
+th {
+    padding: 15px;
+    text-align: center;
+    font-weight: bold;
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    color: #0a1839; 
+}
+
+
+td {
+    padding: 15px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    font-size: 0.95rem;
+}
+.add-course-card {
+    background: rgba(8, 8, 54, 0.6); 
+    backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    padding: 30px;
+    max-width: 500px;
+    margin: 40px auto 100px;
+    color: white;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+}
+
+.add-course-card input, 
+.add-course-card textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: rgba(4, 5, 32, 0.5); 
+    border: 1px solid rgba(77, 208, 225, 0.3);
+    border-radius: 10px;
+    color: white;
+    outline: none;
+}
+button {
+    background-color: #605970;
+    color: #080836; 
+    padding: 12px 30px;  
+    border: none; 
+    border-radius: 10px; 
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer; 
+    transition: all 0.3s ease; 
+    display: block; 
+    margin: 20px auto; 
+    box-shadow: 0 4px 15px rgba(77, 208, 225, 0.3); 
+}
